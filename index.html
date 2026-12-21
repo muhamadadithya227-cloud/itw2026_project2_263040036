@@ -3,34 +3,32 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cirawang &amp; Cirawit - Warung Podjok</title>
-    <meta name="description" content="Cirawang &amp; Cirawit - Warung Podjok. Jajanan pedas, harga bersahabat.">
+    <title>Beranda - Cirawang &amp; Cirawit Warung Podjok</title>
+    <meta name="description" content="Cirawang &amp; Cirawit Warung Podjok: jajanan pedas dengan harga bersahabat. Lihat menu favorit, jam buka, dan cara memesan.">
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&amp;family=Poppins:wght@400;500;600&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-    <!-- Checkbox untuk menu mobile -->
-    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Buka atau tutup menu">
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Buka atau tutup menu navigasi">
 
-    <!-- ===================== NAVBAR ===================== -->
     <header class="site-header">
         <div class="container nav">
-            <a href="#beranda" class="brand">
+            <a href="index.html" class="brand">
                 <span class="brand-name">Cirawang <span>&amp;</span> Cirawit</span>
                 <span class="brand-sub">Warung Podjok</span>
             </a>
 
-            <nav id="nav-menu">
+            <nav id="nav-menu" aria-label="Navigasi utama">
                 <ul>
-                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="index.html" class="active" aria-current="page">Beranda</a></li>
+                    <li><a href="menu.html">Menu</a></li>
                     <li><a href="tentang.html">Tentang</a></li>
-                    <li><a href="#menu">Menu</a></li>
-                    <li><a href="#keunggulan">Keunggulan</a></li>
-                    <li><a href="#galeri">Galeri</a></li>
-                    <li><a href="#lokasi">Lokasi</a></li>
+                    <li><a href="galeri.html">Galeri</a></li>
+                    <li><a href="kontak.html">Kontak</a></li>
                 </ul>
             </nav>
 
@@ -44,38 +42,143 @@
 
     <main>
 
-        <!-- ===================== 1. BERANDA ===================== -->
-        <section id="beranda" class="hero">
+        <!-- ===== HERO ===== -->
+        <section class="hero on-color" aria-labelledby="judul-hero">
             <div class="container hero-grid">
                 <div class="hero-text">
                     <p class="eyebrow">Warung Podjok</p>
-                    <h1>Cirawang <span>&amp;</span> Cirawit</h1>
+                    <h1 id="judul-hero">Cirawang <span>&amp;</span> Cirawit</h1>
                     <p class="lead">Pedasnya bikin nagih, harganya bikin senyum. Mampir ke podjok kami dan rasakan sendiri.</p>
                     <div class="hero-actions">
-                        <a href="#menu" class="btn btn-white">Lihat Menu</a>
-                        
-                        <a href="https://wa.me/62XXXXXXXXXXX" class="btn btn-outline">Pesan via WhatsApp</a>
+                        <a href="menu.html" class="btn btn-white">Lihat Menu</a>
+                        <a href="kontak.html#form-pemesanan" class="btn btn-outline">Pesan Sekarang</a>
                     </div>
                 </div>
                 <div class="hero-media">
-                    <!-- FOTO: images/hero.jpg -->
-                    <div class="slot slot-hero" role="img" aria-label="Suasana Warung Podjok" data-label="Foto utama warung"></div>
+                    <img class="img-cover r-4x5 hero-photo" src="img/hero.jpg" alt="Hidangan andalan Warung Podjok">
                 </div>
             </div>
         </section>
 
         <div class="stripe" aria-hidden="true"></div>
+
+        <!-- ===== MENU FAVORIT ===== -->
+        <section class="section favorit on-color" aria-labelledby="judul-favorit">
+            <div class="container">
+                <header class="section-head">
+                    <p class="eyebrow">Menu Favorit</p>
+                    <h2 id="judul-favorit">Yang paling sering dipesan</h2>
+                    <p>Ganti nama menu, deskripsi, dan harga sesuai daftar menu warung.</p>
+                </header>
+
+                <div class="card-grid">
+                    <article class="menu-card">
+                        <img class="img-cover r-4x3" src="img/menu-1.jpg" alt="[Nama Menu 1]">
+                        <span class="price">Rp 00.000</span>
+                        <div class="menu-card-body">
+                            <h3>[Nama Menu 1]</h3>
+                            <p>Deskripsi singkat menu: bahan utama dan tingkat kepedasannya.</p>
+                        </div>
+                    </article>
+
+                    <article class="menu-card">
+                        <img class="img-cover r-4x3" src="img/menu-2.jpg" alt="[Nama Menu 2]">
+                        <span class="price">Rp 00.000</span>
+                        <div class="menu-card-body">
+                            <h3>[Nama Menu 2]</h3>
+                            <p>Deskripsi singkat menu: bahan utama dan tingkat kepedasannya.</p>
+                        </div>
+                    </article>
+
+                    <article class="menu-card">
+                        <img class="img-cover r-4x3" src="img/menu-3.jpg" alt="[Nama Menu 3]">
+                        <span class="price">Rp 00.000</span>
+                        <div class="menu-card-body">
+                            <h3>[Nama Menu 3]</h3>
+                            <p>Deskripsi singkat menu: bahan utama dan tingkat kepedasannya.</p>
+                        </div>
+                    </article>
+                </div>
+
+                <p class="center-action">
+                    <a href="menu.html" class="btn btn-white">Lihat Semua Menu</a>
+                </p>
+            </div>
+        </section>
+
+        <!-- ===== KEUNGGULAN ===== -->
+        <section class="section why on-color" aria-labelledby="judul-why">
+            <div class="container">
+                <header class="section-head">
+                    <p class="eyebrow">Kenapa Warung Podjok</p>
+                    <h2 id="judul-why">Alasan pelanggan balik lagi</h2>
+                </header>
+
+                <div class="why-grid">
+                    <article class="why-item">
+                        <span class="why-icon" aria-hidden="true">🌶️</span>
+                        <h3>Pedas Nendang</h3>
+                        <p>Level pedas bisa disesuaikan, dari yang malu-malu sampai yang bikin keringetan.</p>
+                    </article>
+                    <article class="why-item">
+                        <span class="why-icon" aria-hidden="true">🍲</span>
+                        <h3>Dimasak Segar</h3>
+                        <p>Dibuat saat dipesan dengan bahan pilihan, bukan stok kemarin.</p>
+                    </article>
+                    <article class="why-item">
+                        <span class="why-icon" aria-hidden="true">💸</span>
+                        <h3>Harga Bersahabat</h3>
+                        <p>Porsi puas, kantong aman. Cocok untuk makan sendiri maupun ramai-ramai.</p>
+                    </article>
+                    <article class="why-item">
+                        <span class="why-icon" aria-hidden="true">🏠</span>
+                        <h3>Suasana Hangat</h3>
+                        <p>Tempat santai untuk nongkrong bareng teman dan keluarga.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== AJAKAN MEMESAN ===== -->
+        <section class="section cta" aria-labelledby="judul-cta">
+            <div class="container">
+                <h2 id="judul-cta">Lapar? Pesan sekarang.</h2>
+                <p>Isi form pemesanan dan kami siapkan pesanan Anda, makan di tempat, dibawa pulang, atau diantar.</p>
+                <a href="kontak.html#form-pemesanan" class="btn btn-red">Isi Form Pemesanan</a>
+            </div>
+        </section>
+
     </main>
 
     <div class="stripe" aria-hidden="true"></div>
 
     <footer class="site-footer">
-        <p><strong>Cirawang &amp; Cirawit</strong> - Warung Podjok</p>
-        <p>&copy; 2026 Warung Podjok. Semua hak dilindungi.</p>
+        <div class="container footer-grid">
+            <div>
+                <p class="footer-brand">Cirawang &amp; Cirawit</p>
+                <p>Warung Podjok</p>
+                <p>[Alamat singkat warung]</p>
+            </div>
+            <nav aria-label="Navigasi footer">
+                <p class="footer-title">Halaman</p>
+                <ul>
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="tentang.html">Tentang</a></li>
+                    <li><a href="galeri.html">Galeri</a></li>
+                    <li><a href="kontak.html">Kontak</a></li>
+                </ul>
+            </nav>
+            <div>
+                <p class="footer-title">Jam buka</p>
+                <p>Setiap hari, 00.00 - 00.00 WIB</p>
+                <p><a href="https://wa.me/62XXXXXXXXXXX">Chat WhatsApp</a></p>
+            </div>
+        </div>
+        <div class="container">
+            <p class="footer-bottom">&copy; 2026 Warung Podjok. Font: Baloo 2 dan Poppins (Google Fonts). Foto: [isi kredit foto].</p>
+        </div>
     </footer>
-
-    <!-- Tombol WhatsApp melayang -->
-    <a href="https://wa.me/62XXXXXXXXXXX" class="wa-float" aria-label="Pesan lewat WhatsApp">💬 Pesan via WA</a>
 
 </body>
 </html>
