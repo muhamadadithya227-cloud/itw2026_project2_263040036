@@ -1,11 +1,81 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cirawang & Cirawit Warung Podjok</title>
+    <title>Cirawang &amp; Cirawit - Warung Podjok</title>
+    <meta name="description" content="Cirawang &amp; Cirawit - Warung Podjok. Jajanan pedas, harga bersahabat.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    
+
+    <!-- Checkbox untuk menu mobile -->
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Buka atau tutup menu">
+
+    <!-- ===================== NAVBAR ===================== -->
+    <header class="site-header">
+        <div class="container nav">
+            <a href="#beranda" class="brand">
+                <span class="brand-name">Cirawang <span>&amp;</span> Cirawit</span>
+                <span class="brand-sub">Warung Podjok</span>
+            </a>
+
+            <nav id="nav-menu">
+                <ul>
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="tentang.html">Tentang</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#keunggulan">Keunggulan</a></li>
+                    <li><a href="#galeri">Galeri</a></li>
+                    <li><a href="#lokasi">Lokasi</a></li>
+                </ul>
+            </nav>
+
+            <label for="nav-toggle" class="burger" aria-hidden="true">
+                <span class="line-1"></span>
+                <span class="line-2"></span>
+                <span class="line-3"></span>
+            </label>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- ===================== 1. BERANDA ===================== -->
+        <section id="beranda" class="hero">
+            <div class="container hero-grid">
+                <div class="hero-text">
+                    <p class="eyebrow">Warung Podjok</p>
+                    <h1>Cirawang <span>&amp;</span> Cirawit</h1>
+                    <p class="lead">Pedasnya bikin nagih, harganya bikin senyum. Mampir ke podjok kami dan rasakan sendiri.</p>
+                    <div class="hero-actions">
+                        <a href="#menu" class="btn btn-white">Lihat Menu</a>
+                        
+                        <a href="https://wa.me/62XXXXXXXXXXX" class="btn btn-outline">Pesan via WhatsApp</a>
+                    </div>
+                </div>
+                <div class="hero-media">
+                    <!-- FOTO: images/hero.jpg -->
+                    <div class="slot slot-hero" role="img" aria-label="Suasana Warung Podjok" data-label="Foto utama warung"></div>
+                </div>
+            </div>
+        </section>
+
+        <div class="stripe" aria-hidden="true"></div>
+    </main>
+
+    <div class="stripe" aria-hidden="true"></div>
+
+    <footer class="site-footer">
+        <p><strong>Cirawang &amp; Cirawit</strong> - Warung Podjok</p>
+        <p>&copy; 2026 Warung Podjok. Semua hak dilindungi.</p>
+    </footer>
+
+    <!-- Tombol WhatsApp melayang -->
+    <a href="https://wa.me/62XXXXXXXXXXX" class="wa-float" aria-label="Pesan lewat WhatsApp">💬 Pesan via WA</a>
+
 </body>
 </html>
