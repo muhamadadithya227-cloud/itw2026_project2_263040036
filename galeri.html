@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeri - Cirawang &amp; Cirawit Warung Podjok</title>
+    <meta name="description" content="Galeri foto Cirawang &amp; Cirawit Warung Podjok: hidangan, suasana, dan keseruan pelanggan.">
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&amp;family=Poppins:wght@400;500;600&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Checkbox untuk hamburger menu (tanpa JavaScript). Harus tetap SEBELUM header. -->
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Buka atau tutup menu navigasi">
+
+    <header class="site-header">
+        <div class="container nav">
+            <a href="index.html" class="brand">
+                <span class="brand-name">Cirawang <span>&amp;</span> Cirawit</span>
+                <span class="brand-sub">Warung Podjok</span>
+            </a>
+
+            <nav id="nav-menu" aria-label="Navigasi utama">
+                <ul>
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="tentang.html">Tentang</a></li>
+                    <li><a href="galeri.html" class="active" aria-current="page">Galeri</a></li>
+                    <li><a href="kontak.html">Kontak</a></li>
+                </ul>
+            </nav>
+
+            <label for="nav-toggle" class="burger" aria-hidden="true">
+                <span class="line-1"></span>
+                <span class="line-2"></span>
+                <span class="line-3"></span>
+            </label>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- ===== HERO HALAMAN ===== -->
+        <section class="page-hero hero-navy on-color" aria-labelledby="judul-galeri">
+            <div class="container">
+                <p class="eyebrow">Galeri</p>
+                <h1 id="judul-galeri">Sekilas dari Warung Podjok</h1>
+                <p>Ketuk foto untuk melihat ukuran besar.</p>
+            </div>
+        </section>
+
+        <!-- ===== GRID FOTO ===== -->
+        <section id="galeri-grid" class="section" aria-label="Kumpulan foto">
+            <div class="container">
+                <div class="gallery-grid">
+                    <a class="thumb" href="#foto-1"><img src="img/BasoAciKomplit.webp" alt="komplit"></a>
+                    <a class="thumb" href="#foto-2"><img src="img/CirawitOnly.webp" alt="Cirawit Only"></a>
+                    <a class="thumb" href="#foto-3"><img src="img/CirawangOnly.webp" alt="Cirawang Only"></a>
+                    <a class="thumb" href="#foto-4"><img src="img/PopIce.webp" alt="Pop Ice"></a>
+                    <a class="thumb" href="#foto-5"><img src="img/IcedChocolate.webp" alt="Iced Chocolate"></a>
+                    <a class="thumb" href="#foto-6"><img src="img/IcedTea.webp" alt="Iced Tea"></a>
+                    <a class="thumb" href="#foto-7"><img src="img/LemonTea.webp" alt="Lemon Tea"></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== LIGHTBOX ===== -->
+        <div class="lightbox" id="foto-1">
+            <a href="#galeri-grid" class="lightbox-close" aria-label="Tutup foto">&times;</a>
+            <img src="img/BasoAciKomplit.webp" alt="Foto galeri 1 ukuran besar">
+            <p>Baso Aci Komplit</p>
+        </div>
+        <div class="lightbox" id="foto-2">
+            <a href="#galeri-grid" class="lightbox-close" aria-label="Tutup foto">&times;</a>
+            <img src="img/CirawitOnly.webp" alt="Foto galeri 2 ukuran besar">
+            <p>Cirawit Only</p>
+        </div>
+        <div class="lightbox" id="foto-3">
+            <a href="#galeri-grid" class="lightbox-close" aria-label="Tutup foto">&times;</a>
+            <img src="img/CirawangOnly.webp" alt="Foto galeri 3 ukuran besar">
+            <p>Cirawang Only</p>
+        </div>
+        <div class="lightbox" id="foto-4">
+            <a href="#galeri-grid" class="lightbox-close" aria-label="Tutup foto">&times;</a>
+            <img src="img/PopIce.webp" alt="Foto galeri 4 ukuran besar">
+            <p>Pop Ice</p>
+        </div>
+        <div class="lightbox" id="foto-5">
+            <a href="#galeri-grid" class="lightbox-close" aria-label="Tutup foto">&times;</a>
+            <img src="img/IcedChocolate.webp" alt="Foto galeri 5 ukuran besar">
+            <p>Iced Chocolate</p>
+        </div>
+        <div class="lightbox" id="foto-6">
+            <a href="#galeri-grid" class="lightbox-close" aria-label="Tutup foto">&times;</a>
+            <img src="img/IcedTea.webp" alt="Foto galeri 6 ukuran besar">
+            <p>Iced Tea</p>
+        </div>
+        <div class="lightbox" id="foto-7">
+            <a href="#galeri-grid" class="lightbox-close" aria-label="Tutup foto">&times;</a>
+            <img src="img/LemonTea.webp" alt="Foto galeri 7 ukuran besar">
+            <p>Lemon Tea</p>
+        </div>
+    </main>
+
+    <div class="stripe" aria-hidden="true"></div>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <p class="footer-brand">Cirawang &amp; Cirawit</p>
+                <p>Warung Podjok</p>
+                <p>Belakang SMPN 1 Soreang</p>
+            </div>
+            <nav aria-label="Navigasi footer">
+                <p class="footer-title">Halaman</p>
+                <ul>
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="tentang.html">Tentang</a></li>
+                    <li><a href="galeri.html">Galeri</a></li>
+                    <li><a href="kontak.html">Kontak</a></li>
+                </ul>
+            </nav>
+            <div>
+                <p class="footer-title">Jam buka</p>
+                <p>Setiap hari, 07.00 - 21.00 WIB</p>
+                <p><a href="https://wa.me/62XXXXXXXXXXX">Chat WhatsApp</a></p>
+            </div>
+        </div>
+        <div class="container">
+            <p class="footer-bottom">&copy; 2026 Warung Podjok. Font: Baloo 2 dan Poppins (Google Fonts). Foto: [isi kredit foto].</p>
+        </div>
+    </footer>
+
+</body>
+</html>
