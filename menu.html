@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu dan Harga - Cirawang &amp; Cirawit Warung Podjok</title>
+    <meta name="description" content="Daftar menu dan harga Cirawang &amp; Cirawit Warung Podjok. Pilih menu favoritmu lalu pesan lewat form.">
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&amp;family=Poppins:wght@400;500;600&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Checkbox untuk hamburger menu -->
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Buka atau tutup menu navigasi">
+
+    <header class="site-header">
+        <div class="container nav">
+            <a href="index.html" class="brand">
+                <span class="brand-name">Cirawang <span>&amp;</span> Cirawit</span>
+                <span class="brand-sub">Warung Podjok</span>
+            </a>
+
+            <nav id="nav-menu" aria-label="Navigasi utama">
+                <ul>
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="menu.html" class="active" aria-current="page">Menu</a></li>
+                    <li><a href="tentang.html">Tentang</a></li>
+                    <li><a href="galeri.html">Galeri</a></li>
+                    <li><a href="kontak.html">Kontak</a></li>
+                </ul>
+            </nav>
+
+            <label for="nav-toggle" class="burger" aria-hidden="true">
+                <span class="line-1"></span>
+                <span class="line-2"></span>
+                <span class="line-3"></span>
+            </label>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- ===== HERO HALAMAN ===== -->
+        <section class="page-hero hero-blue on-color" aria-labelledby="judul-menu">
+            <div class="container">
+                <p class="eyebrow">Daftar Menu</p>
+                <h1 id="judul-menu">Menu &amp; Harga</h1>
+                <p>Pilih yang bikin lapar mata. Semua dimasak saat dipesan.</p>
+            </div>
+        </section>
+
+        <!-- ===== TABEL MENU ===== -->
+        <section class="section" aria-labelledby="judul-tabel">
+            <div class="container">
+                <header class="section-head">
+                    <h2 id="judul-tabel">Daftar menu lengkap</h2>
+                </header>
+
+                <div class="table-wrap" role="region" aria-labelledby="judul-tabel" tabindex="0">
+                    <table>
+                        <caption>Menu dan harga Warung Podjok</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">Menu</th>
+                                <th scope="col">Kategori</th>
+                                <th scope="col" class="col-desc">Deskripsi</th>
+                                <th scope="col">Harga</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th scope="row">Baso Aci Komplit</th>
+                                <td>Makanan</td>
+                                <td class="col-desc">Gabungan baso aci, cirawang, cirawit, ceker dan toping pilihan lainnya dengan kuah kaldu</td>
+                                <td class="price-cell">Rp 25.000</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Cirawit Only</th>
+                                <td>Makanan</td>
+                                <td class="col-desc">Cirawit dengan kuah kaldu dan toping pilihan.</td>
+                                <td class="price-cell">Rp 20.000</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Cirawang Only</th>
+                                <td>Makanan</td>
+                                <td class="col-desc">Cirawang dengan kuah kaldu dan toping pilihan.</td>
+                                <td class="price-cell">Rp 20.000</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Iced Tea</th>
+                                <td>Minuman</td>
+                                <td class="col-desc">Iced tea yang menyegarkan.</td>
+                                <td class="price-cell">Rp 10.000</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Iced Chocolate</th>
+                                <td>Minuman</td>
+                                <td class="col-desc">Iced chocolate yang lezat.</td>
+                                <td class="price-cell">Rp 12.000</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Pop Ice</th>
+                                <td>Minuman</td>
+                                <td class="col-desc">Pop ice yang menyegarkan.</td>
+                                <td class="price-cell">Rp 8.000</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Lemon Tea</th>
+                                <td>Minuman</td>
+                                <td class="col-desc">Lemon tea yang menyegarkan.</td>
+                                <td class="price-cell">Rp 10.000</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p class="center-action">
+                    <a href="kontak.html#form-pemesanan" class="btn btn-red">Pesan Sekarang</a>
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <div class="stripe" aria-hidden="true"></div>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <p class="footer-brand">Cirawang &amp; Cirawit</p>
+                <p>Warung Podjok</p>
+                <p>Belakang SMPN 1 Soreang</p>
+            </div>
+            <nav aria-label="Navigasi footer">
+                <p class="footer-title">Halaman</p>
+                <ul>
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="tentang.html">Tentang</a></li>
+                    <li><a href="galeri.html">Galeri</a></li>
+                    <li><a href="kontak.html">Kontak</a></li>
+                </ul>
+            </nav>
+            <div>
+                <p class="footer-title">Jam buka</p>
+                <p>Setiap hari, 07.00 - 21.00 WIB</p>
+                <p><a href="https://wa.me/62XXXXXXXXXXX">Chat WhatsApp</a></p>
+            </div>
+        </div>
+        <div class="container">
+            <p class="footer-bottom">&copy; 2026 Warung Podjok. Font: Baloo 2 dan Poppins (Google Fonts). Foto: [isi kredit foto].</p>
+        </div>
+    </footer>
+
+</body>
+</html>
