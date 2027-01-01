@@ -144,7 +144,7 @@ p {
     opacity: 0.85;
 }
 
-/* gambar umum (dipotong rapi dengan object-fit) */
+/* gambar umum */
 .img-cover {
     width: 100%;
     object-fit: cover;
@@ -214,9 +214,7 @@ p {
     );
 }
 
-/* =====================================================================
-   HEADER & NAVIGASI (hamburger tanpa JavaScript)
-   ===================================================================== */
+/*  HEADER & NAVIGASI (hamburger tanpa JavaScript) */
 .site-header {
     position: sticky;
     top: 0;
@@ -343,9 +341,7 @@ p {
     }
 }
 
-/* =====================================================================
-   ANIMASI
-   ===================================================================== */
+/* ANIMASI */
 @keyframes fade-up {
     from {
         opacity: 0;
@@ -362,9 +358,7 @@ p {
     to   { opacity: 1; }
 }
 
-/* =====================================================================
-   BERANDA - hero gradasi merah ke biru
-   ===================================================================== */
+/* BERANDA - hero gradasi merah ke biru */
 .hero {
     padding: clamp(3rem, 8vw, 5.5rem) 0 clamp(4rem, 9vw, 6.5rem);
     color: #ffffff;
@@ -417,9 +411,7 @@ p {
 .hero-text > :nth-child(3) { animation-delay: 0.3s; }
 .hero-text > :nth-child(4) { animation-delay: 0.4s; }
 
-/* =====================================================================
-   BERANDA - menu favorit (biru tua, kartu putih)
-   ===================================================================== */
+/* BERANDA - menu favorit */
 .favorit {
     background: linear-gradient(180deg, var(--navy) 0%, #12318a 100%);
 }
@@ -474,9 +466,7 @@ p {
     text-align: center;
 }
 
-/* =====================================================================
-   BERANDA - keunggulan (merah)
-   ===================================================================== */
+/* BERANDA - keunggulan */
 .why {
     background: linear-gradient(135deg, var(--red) 0%, var(--red-dark) 100%);
 }
@@ -511,9 +501,7 @@ p {
     font-size: 0.92rem;
 }
 
-/* =====================================================================
-   BERANDA - ajakan memesan (krem)
-   ===================================================================== */
+/* BERANDA - ajakan memesan */
 .cta {
     background: var(--soft);
     text-align: center;
@@ -525,9 +513,7 @@ p {
     color: var(--muted);
 }
 
-/* =====================================================================
-   HERO HALAMAN DALAM (tiap halaman beda warna)
-   ===================================================================== */
+/* HERO HALAMAN DALAM */
 .page-hero {
     padding: clamp(3rem, 7vw, 4.5rem) 0;
     text-align: center;
@@ -560,9 +546,7 @@ p {
     background: linear-gradient(100deg, var(--blue) 0%, var(--blue) 50%, var(--red) 50%, var(--red) 100%);
 }
 
-/* =====================================================================
-   MENU - tabel harga
-   ===================================================================== */
+/* MENU - tabel harga */
 .menu-note {
     max-width: 640px;
     margin: 0 auto 2rem;
@@ -633,9 +617,7 @@ tbody th {
     display: none;
 }
 
-/* =====================================================================
-   TENTANG
-   ===================================================================== */
+/* TENTANG */
 .story {
     background: var(--soft);
     overflow: hidden; /* bingkai dekoratif tidak bikin scroll samping */
@@ -695,9 +677,7 @@ tbody th {
     margin: 0;
 }
 
-/* =====================================================================
-   GALERI - grid foto + lightbox CSS-only (:target)
-   ===================================================================== */
+/* GALERI - grid foto + lightbox */
 .gallery-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -775,9 +755,7 @@ tbody th {
     transform: scale(1.1);
 }
 
-/* =====================================================================
-   KONTAK & FORM PEMESANAN
-   ===================================================================== */
+/* KONTAK & FORM PEMESANAN */
 .contact-grid {
     display: grid;
     gap: 2.5rem;
@@ -911,9 +889,7 @@ legend {
     justify-self: start;
 }
 
-/* =====================================================================
-   FOOTER
-   ===================================================================== */
+/* FOOTER */
 .site-footer {
     padding: 3rem 0 1.5rem;
     color: #ffffff;
@@ -966,9 +942,7 @@ legend {
     text-align: center;
 }
 
-/* =====================================================================
-   TABLET (768px ke atas)
-   ===================================================================== */
+/* TABLET */
 @media (min-width: 768px) {
     .burger {
         display: none;
@@ -1038,9 +1012,7 @@ legend {
     }
 }
 
-/* =====================================================================
-   DESKTOP (1100px ke atas)
-   ===================================================================== */
+/* DESKTOP */
 @media (min-width: 1100px) {
     .why-grid {
         grid-template-columns: repeat(4, 1fr);
@@ -1055,21 +1027,5 @@ legend {
     .gallery-grid .thumb:first-child {
         grid-column: span 2;
         grid-row: span 2;
-    }
-}
-
-/* =====================================================================
-   PENGGUNA YANG MEMILIH GERAK DIKURANGI
-   ===================================================================== */
-@media (prefers-reduced-motion: reduce) {
-    html {
-        scroll-behavior: auto;
-    }
-
-    *,
-    *::before,
-    *::after {
-        animation: none !important;
-        transition: none !important;
     }
 }
