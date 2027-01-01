@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak dan Pemesanan - Cirawang &amp; Cirawit Warung Podjok</title>
+    <meta name="description" content="Alamat, jam buka, dan form pemesanan Cirawang &amp; Cirawit Warung Podjok. Pesan untuk makan di tempat, dibawa pulang, atau diantar.">
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&amp;family=Poppins:wght@400;500;600&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Buka atau tutup menu navigasi">
+
+    <header class="site-header">
+        <div class="container nav">
+            <a href="index.html" class="brand">
+                <span class="brand-name">Cirawang <span>&amp;</span> Cirawit</span>
+                <span class="brand-sub">Warung Podjok</span>
+            </a>
+
+            <nav id="nav-menu" aria-label="Navigasi utama">
+                <ul>
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="tentang.html">Tentang</a></li>
+                    <li><a href="galeri.html">Galeri</a></li>
+                    <li><a href="kontak.html" class="active" aria-current="page">Kontak</a></li>
+                </ul>
+            </nav>
+
+            <label for="nav-toggle" class="burger" aria-hidden="true">
+                <span class="line-1"></span>
+                <span class="line-2"></span>
+                <span class="line-3"></span>
+            </label>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- ===== HERO HALAMAN ===== -->
+        <section class="page-hero hero-split on-color" aria-labelledby="judul-kontak">
+            <div class="container">
+                <p class="eyebrow">Kontak &amp; Pemesanan</p>
+                <h1 id="judul-kontak">Mampir atau pesan dari rumah</h1>
+                <p>Isi form di bawah, atau hubungi kami langsung lewat WhatsApp.</p>
+            </div>
+        </section>
+
+        <!-- ===== INFO + FORM ===== -->
+        <section class="section" aria-label="Informasi kontak dan form pemesanan">
+            <div class="container contact-grid">
+
+                <div class="contact-info">
+                    <h2>Lokasi &amp; jam buka</h2>
+                    <p>Cari kami di podjok jalan, dan datang saat perut sudah lapar.</p>
+
+                    <ul class="info-list">
+                        <li>
+                            <span class="info-icon" aria-hidden="true">📍</span>
+                            <div><strong>Alamat</strong><br>Belakang SMPN 1 Soreang</div>
+                        </li>
+                        <li>
+                            <span class="info-icon" aria-hidden="true">📞</span>
+                            <div><strong>WhatsApp</strong><br><a href="https://wa.me/62XXXXXXXXXXX">08XX-XXXX-XXXX</a></div>
+                        </li>
+                    </ul>
+
+                    <div class="table-wrap hours-table">
+                        <table>
+                            <caption>Jam buka</caption>
+                            <thead>
+                                <tr>
+                                    <th scope="col">Hari</th>
+                                    <th scope="col">Jam</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <th scope="row">Senin - Jumat</th>
+                                    <td>07.00 - 21.00 WIB</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Sabtu - Minggu</th>
+                                    <td>07.00 - 21.00 WIB</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                  
+                </div>
+                <form id="form-pemesanan" class="order-form" method="post">
+                    <h2>Form pemesanan</h2>
+
+                    <div class="field">
+                        <label for="nama">Nama</label>
+                        <input type="text" id="nama" name="nama" required autocomplete="name" placeholder="Nama lengkap Anda">
+                    </div>
+
+                    <div class="field">
+                        <label for="whatsapp">Nomor WhatsApp</label>
+                        <input type="tel" id="whatsapp" name="whatsapp" required autocomplete="tel" placeholder="08XXXXXXXXXX">
+                    </div>
+
+                    <div class="field">
+                        <label for="tanggal">Tanggal pesanan</label>
+                        <input type="date" id="tanggal" name="tanggal" required autocomplete="off">
+                    </div>
+
+                    <fieldset>
+                        <legend>Cara menikmati</legend>
+                        <div class="choices">
+                            <div class="choice">
+                                <input type="radio" id="cara-ditempat" name="cara" value="Makan di tempat" required>
+                                <label for="cara-ditempat">Makan di tempat</label>
+                            </div>
+                            <div class="choice">
+                                <input type="radio" id="cara-bawapulang" name="cara" value="Bawa pulang">
+                                <label for="cara-bawapulang">Bawa pulang</label>
+                            </div>
+                            <div class="choice">
+                                <input type="radio" id="cara-antar" name="cara" value="Diantar">
+                                <label for="cara-antar">Diantar</label>
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <div class="field">
+                        <label for="menu-pilihan">Menu pilihan</label>
+                        <select id="menu-pilihan" name="menu" required autocomplete="off">
+                            <option value="" selected disabled>Pilih menu</option>
+                            <option>Baso Aci Komplit</option>
+                            <option>Cirawit Only</option>
+                            <option>Cirawang Only</option>
+                        </select>
+                    </div>
+
+                    <div class="field">
+                        <label for="jumlah">Jumlah porsi</label>
+                        <input type="number" id="jumlah" name="jumlah" min="1" max="50" value="1" required autocomplete="off">
+                    </div>
+
+                    <fieldset>
+                        <legend>Tambahan (boleh lebih dari satu)</legend>
+                        <div class="choices">
+                            <div class="choice">
+                                <input type="checkbox" id="tambah-sambal" name="tambahan" value="Sambal ekstra">
+                                <label for="tambah-sambal">Sambal ekstra</label>
+                            </div>
+                            <div class="choice">
+                                <input type="checkbox" id="tambah-bawang" name="tambahan" value="Tanpa bawang">
+                                <label for="tambah-bawang">Tanpa bawang</label>
+                            </div>
+                            <div class="choice">
+                                <input type="checkbox" id="tambah-pedas" name="tambahan" value="Level pedas tinggi">
+                                <label for="tambah-pedas">Level pedas tinggi</label>
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <div class="field">
+                        <label for="catatan">Catatan untuk dapur</label>
+                        <textarea id="catatan" name="catatan" rows="4" placeholder="Misalnya alamat antar atau permintaan khusus"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-red">Kirim Pesanan</button>
+                </form>
+
+            </div>
+        </section>
+
+    </main>
+
+    <div class="stripe" aria-hidden="true"></div>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <p class="footer-brand">Cirawang &amp; Cirawit</p>
+                <p>Warung Podjok</p>
+                <p>Belakang SMPN 1 Soreang</p>
+            </div>
+            <nav aria-label="Navigasi footer">
+                <p class="footer-title">Halaman</p>
+                <ul>
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="tentang.html">Tentang</a></li>
+                    <li><a href="galeri.html">Galeri</a></li>
+                    <li><a href="kontak.html">Kontak</a></li>
+                </ul>
+            </nav>
+            <div>
+                <p class="footer-title">Jam buka</p>
+                <p>Setiap hari, 00.00 - 00.00 WIB</p>
+                <p><a href="https://wa.me/62XXXXXXXXXXX">Chat WhatsApp</a></p>
+            </div>
+        </div>
+        <div class="container">
+            <p class="footer-bottom">&copy; 2026 Warung Podjok. Font: Baloo 2 dan Poppins (Google Fonts). Foto: [isi kredit foto].</p>
+        </div>
+    </footer>
+
+</body>
+</html>
