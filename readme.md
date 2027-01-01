@@ -18,5 +18,6 @@ Website tentang warung kami, menyediakan hidangan aci dan macam macam minuman.
 | Tanggal | Tool | Untuk apa | Yang saya ambil |
 |------------|--------|----------------------|-------------------------------------|
 | 2026-12-20 | Gemini | Ide teks | Mengembangkan kalimat untuk teks utama |
+| 2026-12-20 | Gemini | saran teks | generate teks hook |
 | 2026-12-21 | Gemini | generate gambar | generate ilustrasi gambar menu |
 | 2026-12-21 | Gemini | generate gambar | generate ilustrasi gambar owner |
