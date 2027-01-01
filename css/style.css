@@ -214,7 +214,7 @@ p {
     );
 }
 
-/*  HEADER & NAVIGASI (hamburger tanpa JavaScript) */
+/*  HEADER & NAVIGASI */
 .site-header {
     position: sticky;
     top: 0;
